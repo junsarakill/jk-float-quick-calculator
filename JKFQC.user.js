@@ -1,13 +1,14 @@
 // ==UserScript==
 // @name         플로팅 계산기
 // @namespace    http://tampermonkey.net/
-// @version      1.2
+// @version      1.3
 // @description  Alt + C를 누르면 마우스 커서 근처에 간단한 계산을 할 수 있는 입력창이 나타납니다.
 // @author       JKAKK
 // @match        *://*/*
 // @updateURL    https://raw.githubusercontent.com/junsarakill/jk-float-quick-calculator/main/JKFQC.user.js
 // @downloadURL  https://raw.githubusercontent.com/junsarakill/jk-float-quick-calculator/main/JKFQC.user.js
 // @grant        none
+// @noframes
 // ==/UserScript==
 
 (function()
